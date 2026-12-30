@@ -1,0 +1,7 @@
+{
+  "name": "kunya-blaze-nexus-teachers",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nexus Teachers for Kunya Blaze",
+  "dependencies": { "@netlify/blobs": "^8.0.0" }
+}
